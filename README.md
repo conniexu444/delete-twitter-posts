@@ -4,6 +4,54 @@ A Python service that allows you to clean up your Twitter/X account by:
 - Unfavoriting all liked tweets
 - Deleting all your tweets (including retweets)
 
+## 🚀 Two Versions Available
+
+### 1. Browser Automation Version (RECOMMENDED - FREE!)
+**File**: `twitter_deleter_browser.py`
+
+✅ **No API costs** - completely free
+✅ **No API setup** - just run and log in
+✅ **Visual feedback** - watch it work
+❌ Slower than API
+❌ May break if Twitter changes their UI
+
+**Perfect for**: One-time cleanup, personal use, avoiding API costs
+
+[📖 Browser Version Documentation](README-BROWSER.md)
+
+### 2. API Version
+**File**: `twitter_deleter.py`
+
+✅ Fast and reliable
+✅ Stable (won't break with UI changes)
+❌ **Requires paid Twitter API access** ($100+/month)
+❌ Complex setup with API keys
+
+**Perfect for**: Automated/scheduled deletions, high-volume accounts
+
+[📖 API Version Documentation](SETUP.md)
+
+## Quick Start (Browser Version - No API Needed!)
+
+```bash
+# Install dependencies
+pip install -r requirements-browser.txt
+
+# Install browser
+playwright install chromium
+
+# Run the script
+python twitter_deleter_browser.py
+```
+
+That's it! The browser will open and guide you through the process.
+
+---
+
+# API Version Documentation
+
+> ⚠️ **Note**: The API version requires a paid Twitter API subscription ($100+/month). If you don't have API access, use the browser version above.
+
 ## Features
 
 - **Safe Authentication**: Uses Twitter's official API with OAuth
